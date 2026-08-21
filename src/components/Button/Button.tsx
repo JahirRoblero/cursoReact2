@@ -15,3 +15,5 @@ export const Button = ({label, parentMethod} : Props) => {
         </button>
     );
 }
+
+//Minuto 2:30
